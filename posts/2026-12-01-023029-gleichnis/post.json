@@ -1,0 +1,136 @@
+{
+  "typ": "gleichnis",
+  "erstellt": "2026-12-01T02:32:26.205Z",
+  "themenfeld": "Psychologie des Alltags: Denkfehler, Selbsttäuschung, warum wir tun, was wir tun",
+  "bildstil": "illustration",
+  "design": "papier",
+  "thema": "Regression zur Mitte als Denkfehler",
+  "titel": "In einem Bergdorf wurde nach einer guten Ernte nie gefeiert. Die Alten hatten bemerkt: Auf ein Fest folgte meist ein schlechteres Jahr.",
+  "aufhaenger": "Gezählt hatten sie richtig.",
+  "bildidee": "A hand-drawn ink and watercolor illustration in the style of a picture book for adults: a quiet mountain village at dusk after the harvest, full sheaves stacked in silence and a fiddle hanging unused beside a dark doorway. Warm last light spills across the terraced fields while every window stays dark. Far beyond the pass, tiny festive bonfires glow in a neighboring valley.",
+  "bilder_auf_jeder_seite": true,
+  "seiten": [
+    {
+      "ueberschrift": "",
+      "absaetze": [
+        "Früher tanzte das Dorf nach jeder reichen Ernte drei Tage lang.",
+        "Doch die Alten merkten sich, was danach kam: **meist ein schlechteres Jahr.**"
+      ],
+      "bildidee": "Ink and watercolor illustration of small silhouetted villagers dancing around a harvest bonfire at night, a fiddler on a barrel, sparks rising into a starry mountain sky."
+    },
+    {
+      "ueberschrift": "",
+      "absaetze": [
+        "Nach einer kargen Ernte dagegen fasteten alle und standen eine Stunde früher auf.",
+        "Das Jahr danach wurde meist besser."
+      ],
+      "bildidee": "Ink and watercolor illustration of bent, faceless figures climbing to thin terraced fields under fading stars before dawn, empty baskets on their backs and a pale lantern at the field's edge."
+    },
+    {
+      "ueberschrift": "",
+      "absaetze": [
+        "So wurde es Brauch: Eine gute Ernte bringt man still ein. Kein Tanz, kein Lied.",
+        "Kam trotzdem ein schlechtes Jahr, fand sich immer einer, der leise gesungen hatte."
+      ],
+      "bildidee": "Ink and watercolor illustration of heavy grain sacks carried silently into a barn by figures seen from behind, a fiddle hanging untouched on the wall in golden evening light."
+    },
+    {
+      "ueberschrift": "",
+      "absaetze": [
+        "Ein Hirte des Dorfes trieb jeden Sommer Ziegen über den Pass. Drüben lag ein Nachbardorf mit demselben Wetter.",
+        "Dort tanzten sie nach guten Ernten und fasteten nie."
+      ],
+      "bildidee": "Ink and watercolor illustration of a small shepherd seen from behind driving goats over a high mountain pass, two similar villages spread out in the valleys on either side."
+    },
+    {
+      "ueberschrift": "",
+      "absaetze": [
+        "Mit den Jahren kannte er die Ernten beider Dörfer. Sie stiegen und fielen fast im selben Takt.",
+        "*Das Fest hatte nichts verdorben. Das Fasten nichts gerettet.*"
+      ],
+      "bildidee": "Ink and watercolor illustration of two neighboring valleys side by side, the same dark storm cloud and the same patch of sunlight falling over the fields of both villages."
+    },
+    {
+      "ueberschrift": "",
+      "absaetze": [
+        "Er erzählte es im Dorf. Man winkte ab.",
+        "Nach der nächsten reichen Ernte fiedelte er laut auf dem Pass. Das Jahr darauf wurde schlechter.",
+        "*Nun hatten sie einen Beweis mehr.*"
+      ],
+      "bildidee": "Ink and watercolor illustration of a tiny lone figure playing a fiddle on a moonlit mountain pass, seen from far below, while every shutter in the village is closed."
+    },
+    {
+      "ueberschrift": "Das hat einen Namen: Regression zur Mitte",
+      "absaetze": [
+        "Wo Zufall mitspielt, folgt auf ein Ausnahmejahr meist ein gewöhnlicheres.",
+        "Wer dann eingreift, hält den Zufall für seine Wirkung. **Das nächste Jahr gibt ihm meist recht.**"
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "Bei Kindern, im Team, bei dir selbst",
+      "absaetze": [
+        "Nach dem Ausrutscher schimpfst du, und es wird besser. Nach der Glanzleistung lobst du, und es wird schwächer.",
+        "**So lehrt dich der Zufall: mehr schimpfen, weniger loben.**"
+      ],
+      "bildidee": ""
+    }
+  ],
+  "caption": "Dieser Denkfehler fühlt sich nicht wie Aberglaube an. Er fühlt sich wie Erfahrung an. Man hat es ja selbst erlebt, oft genug.\n\nDie Gegenprobe ist unbequem: Wie oft wurde es besser, ohne dass jemand geschimpft, gefastet oder etwas umgestellt hat? Das zählt kaum jemand mit.\n\nWelche deiner Regeln stammt aus so einem Jahr?",
+  "hashtags": [
+    "Denkfehler",
+    "Psychologie",
+    "Gleichnis",
+    "Selbsttäuschung"
+  ],
+  "quellen": [],
+  "lektorat": {
+    "entwurf": 1,
+    "titelseite": {
+      "note": 7,
+      "begruendung": "„Gezählt hatten sie richtig“ ist ein guter Haken: Man will wissen, wo der Fehler steckt, wenn die Zählung stimmt. Der Einstieg „In einem Bergdorf …“ klingt nach Märchen und wirkt im Feed etwas langsam, gerade nach Fährmann, Töpferin und Pfau."
+    },
+    "ueberraschung": {
+      "note": 8,
+      "begruendung": "Regression zur Mitte kennt kaum ein Laie. Die Wendung auf Seite 7 sitzt: Der Gegenbeweis des Hirten wird selbst zum „Beweis mehr“. Die Pointe auf Seite 9, „mehr schimpfen, weniger loben“, dreht die Lehre schmerzhaft auf den Alltag."
+    },
+    "stimmigkeit": {
+      "note": 7,
+      "begruendung": "Das Nachbardorf als Vergleichsgruppe ist logisch sauber gebaut (Seite 5/6). Zwei Stellen wackeln. Früher aufstehen nach karger Ernte könnte die Ernte tatsächlich verbessern; das ist eine echte Ursache, kein Ritual. Und auf Seite 7 bleibt unklar, warum der Hirte ausgerechnet nach einer reichen Ernte fiedelt. Nach dem Muster, das er selbst kennt, musste darauf ein schlechteres Jahr folgen."
+    },
+    "gehalt": {
+      "note": 8,
+      "begruendung": "Man nimmt einen echten Denkfehler mit Namen mit. Dazu eine unbequeme Übertragung auf Lob und Tadel bei Kindern und im Team, die das eigene Verhalten in Frage stellt. Die konkrete Gegenprobe steht allerdings nur in der Bildunterschrift, nicht im Karussell."
+    },
+    "abwechslung": {
+      "note": 5,
+      "begruendung": "Das Thema ist neu, aber die Machart ist bekannt: wieder ein archaisches Dorf-Gleichnis wie Fährmann, Töpferin, Pfau und Bote. Wieder ein kundiger Außenseiter, wieder ein Schwenk „Das hat einen Namen“ wie bei Wald („Der Denkfehler hat einen Namen“). Dass der Hirte scheitert, statt die Weisheit zu bringen, ist der einzige eigene Zug."
+    },
+    "sprache": {
+      "note": 8,
+      "begruendung": "Kurze, ruhige Sätze mit guten Bildern („fand sich immer einer, der leise gesungen hatte“, „fiedelte er laut auf dem Pass“). Keine Predigt, Seite 9 endet mit einer Pointe statt mit einem Appell."
+    },
+    "schwaechste_stelle": "Seite 7: Der Hirte fiedelt nach einer reichen Ernte, also genau dann, wenn nach allem Erzählten ein schlechteres Jahr am wahrscheinlichsten ist. Wer genau liest, fragt sich, ob er dumm ist, trotzig oder ob das Absicht der Erzählung ist. Die eigentlich starke Pointe, dass auch der Kluge in die Falle tappt, geht so in Verwirrung unter.",
+    "hinweise": "Mach auf Seite 7 klar, was der Hirte vorhat: Er will beweisen, dass das Fest harmlos ist, und wählt dafür ausgerechnet das Jahr, in dem der Absturz am wahrscheinlichsten ist. Ein halber Satz wie „Er hatte nicht gemerkt, dass er sich den schlechtesten Moment ausgesucht hatte“ genügt. Ersetze „eine Stunde früher aufstehen“ durch eine rein rituelle Handlung (Glocke läuten, Opfergabe), damit keine echte Ursache im Spiel ist. Hol die Gegenprobe aus der Bildunterschrift als eigene Schlussseite ins Karussell, etwa so: „Bevor du eine Regel aus Erfahrung ableitest: Wie oft wurde es auch ohne dein Zutun besser?“. Ergänze auf Seite 9 einen Satz, dass Lob und Tadel nicht wirkungslos sind, nur dass das nächste Ergebnis darüber nichts verrät. Prüfe außerdem, ob ein anderes Setting als Dorf, Ernte und Hirte möglich ist, damit sich der Beitrag von den letzten Gleichnissen abhebt.",
+    "schnitt": 7.6,
+    "bestanden": true
+  },
+  "bildpruefung": {
+    "passt": true,
+    "grund": "Das Bild zeigt im bestellten Tusche-Aquarell-Stil die Garben, die ungenutzte Geige an der dunklen Tür, die dunklen Fenster und die fernen Feuer im Nachbartal, und der große, warm beleuchtete Vordergrund vor dem Sonnenuntergang bleibt auch als Vorschaubild lesbar, ohne Verformungen oder Schrift."
+  },
+  "titelbild": "ki",
+  "seitenbilder": 6,
+  "bilder": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg"
+  ]
+}
