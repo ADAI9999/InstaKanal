@@ -1,0 +1,121 @@
+{
+  "typ": "liste",
+  "erstellt": "2026-12-01T03:40:22.463Z",
+  "themenfeld": "Geld und Besitz: Gewohnheiten, Verzicht, der Unterschied zwischen reich wirken und reich sein",
+  "bildstil": "ort",
+  "design": "vollbild",
+  "thema": "Gehaltsplus behalten, Polster in Monaten",
+  "titel": "Die Gehaltserhöhung ist da. Drei Monate später ist dein Konto am Monatsende so leer wie vorher. Fünf Schritte, damit das Plus bleibt.",
+  "aufhaenger": "Und eine Zahl, die mit mehr Gehalt sinken kann.",
+  "bildidee": "A narrow hallway of a small city apartment at dusk, lit only by a hard beam of low evening sun falling through a half-open door. Along the wall stand several unopened delivery boxes and a new armchair still wrapped in plastic, while on a shelf above them an open, empty metal cash box catches the light. Muted, realistic colors, no people, no text.",
+  "bilder_auf_jeder_seite": false,
+  "seiten": [
+    {
+      "ueberschrift": "1. Rechne netto, sobald die Zusage da ist",
+      "absaetze": [
+        "300 Euro brutto mehr, bei rund 45.000 Euro Jahresgehalt in Steuerklasse I: Auf dem Konto landen grob 160 Euro.",
+        "**Wer mit 300 plant, verteilt 140 Euro, die nie ankommen.**"
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "2. Such auf alten Kontoauszügen, wo die letzte Erhöhung geblieben ist",
+      "absaetze": [
+        "Noch vor dem ersten Zahltag: Leg den Monat vor deiner letzten Erhöhung neben einen von heute. Was kostet jetzt mehr?",
+        "Achte auf das, was du nie beschlossen hast. *Dort versickert wahrscheinlich auch das neue Plus.*"
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "3. Richte den Dauerauftrag ein, bevor das Plus zum ersten Mal kommt",
+      "absaetze": [
+        "Zum Beispiel 110 Euro am Tag nach dem Gehalt, auf ein eigenes Konto. Was nie auf dem Girokonto lag, fehlt dir kaum.",
+        "Die übrigen 50 bekommen einen Namen: Konzert, Kletterhalle, Essen mit Freunden.",
+        "**So merkst du überhaupt, dass du mehr verdienst.**"
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "4. Lass die festen Kosten als Letztes steigen",
+      "absaetze": [
+        "In den Monaten danach lockt das Größere: Wohnung, Auto, Abo.",
+        "Ein Abendessen lässt du nächsten Monat einfach weg. Ein Leasingvertrag läuft oft drei Jahre, auch wenn dein Job wackelt.",
+        "*Was du jeden Monat zahlst, musst du jeden Monat neu verdienen.*"
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "5. Rechne aus, wie viele Monate du ohne Gehalt auskämst",
+      "absaetze": [
+        "Rücklage geteilt durch monatliche Ausgaben.",
+        "12.000 Euro Rücklage, 2.400 Euro Ausgaben im Monat: **fünf Monate.**",
+        "Rechne das jedes Jahr neu. Steigt die Zahl, wirst du reicher. Egal, was auf dem Lohnzettel steht."
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "Mehr Gehalt, weniger Monate",
+      "absaetze": [
+        "Gibst du die 160 Euro ganz aus, brauchst du 2.560 Euro im Monat. Die 12.000 Euro reichen dann nur noch knapp 4,7 Monate.",
+        "Mit dem Plan aus Schritt 3 sind es nach einem Jahr rund 5,4.",
+        "*Ein Plus kann dich sichtbar reicher machen. Oder wirklich.*"
+      ],
+      "bildidee": ""
+    }
+  ],
+  "caption": "Eine Gehaltserhöhung fühlt sich nicht lange wie eine an. Nach ein paar Monaten ist sie einfach dein Gehalt.\n\nWas sie für dich bedeutet, entscheidet sich deshalb früh: in den Wochen, bevor du dich an sie gewöhnt hast.\n\nWie viele Monate kämst du heute ohne Gehalt aus? Schätz erst. Dann rechne nach.",
+  "hashtags": [
+    "Gehaltserhöhung",
+    "Sparen",
+    "Finanzen",
+    "Geldgewohnheiten"
+  ],
+  "quellen": [],
+  "lektorat": {
+    "entwurf": 2,
+    "titelseite": {
+      "note": 7,
+      "begruendung": "„Drei Monate später ist dein Konto am Monatsende so leer wie vorher“ trifft eine Erfahrung, die fast jeder kennt. Der Haken „eine Zahl, die mit mehr Gehalt sinken kann“ weckt echte Neugier. Das Versprechen „Fünf Schritte“ klingt dagegen nach Ratgeber-Standard und bremst den Sog."
+    },
+    "ueberraschung": {
+      "note": 6,
+      "begruendung": "Lifestyle-Inflation und „erst sparen, dann ausgeben“ kennt man aus jedem Finanzratgeber. Zwei Dinge sind für den durchschnittlichen Leser trotzdem neu: dass von 300 brutto nur rund 160 ankommen, und dass die Reichweite in Monaten bei mehr Gehalt von 5 auf 4,7 sinkt. Die Pointe „sichtbar reicher oder wirklich“ trifft das Themenfeld genau."
+    },
+    "stimmigkeit": {
+      "note": 7,
+      "begruendung": "Die Zahlen halten der Nachprüfung stand: 110 + 50 = 160, 12.000 / 2.400 = 5, 12.000 / 2.560 ≈ 4,7 und 13.320 / 2.450 ≈ 5,4. Allerdings vergleicht Seite 7 einen Sofortwert mit einem Wert nach einem Jahr, ohne zu sagen, dass die erste Variante nach einem Jahr immer noch bei 4,7 steht. Außerdem verwischt der Kontoauszug-Vergleich auf Seite 3 Inflation und eigene Gewohnheiten."
+    },
+    "gehalt": {
+      "note": 7,
+      "begruendung": "Man nimmt eine konkrete Rechenregel mit (netto statt brutto planen) und eine Messgröße für echten Wohlstand (Rücklage geteilt durch Monatsausgaben), die man sofort auf sich anwenden kann. Dazu kommt ein brauchbarer Satz: „Was du jeden Monat zahlst, musst du jeden Monat neu verdienen.“"
+    },
+    "abwechslung": {
+      "note": 6,
+      "begruendung": "Geld war zuletzt schon mehrfach dran: 72-Stunden-Regel, Verkaufstricks, Pfau-Gleichnis. Außerdem schließt der Beitrag fast nahtlos an „Gehaltsgespräch vorbereiten“ an. Die nummerierten Schritte gleichen „Fünf Schritte für den Tag danach“ und sind eher Anleitung als Liste. Eigen ist der Runway-Blick, nicht der Aufbau."
+    },
+    "sprache": {
+      "note": 7,
+      "begruendung": "Meist knapp und ohne Predigt, mit guten Sätzen wie „Achte auf das, was du nie beschlossen hast“. Die Überschriften sind aber teils überlang („Such auf alten Kontoauszügen, wo die letzte Erhöhung geblieben ist“). Seite 7 wird zur Rechenaufgabe mit Dezimalstellen."
+    },
+    "schwaechste_stelle": "Seite 7: Ausgerechnet die versprochene Auflösung kommt als dichte Rechnung mit 2.560 Euro, 4,7 und 5,4 Monaten. Wer wischt, muss hier anhalten und nachrechnen. Wer Fehler sucht, merkt, dass ein Sofortwert mit einem Wert nach einem Jahr verglichen wird. Der Kontrast wirkt dadurch konstruierter, als er ist.",
+    "hinweise": "Mach Seite 7 zu einem klaren Vorher-nachher mit gleichem Zeitpunkt, etwa „nach einem Jahr: alles ausgegeben 4,7 Monate, mit Plan 5,4 Monate“, und runde sichtbar. Kürze die Überschriften auf drei bis fünf Wörter und verschiebe die Erklärung in den Text darunter. Bei Seite 3 reicht die Frage „Welche festen Kosten sind seit deiner letzten Erhöhung dazugekommen?“ statt eines Kontoauszugsvergleichs, den Inflation verzerrt. Erwähne kurz, dass die 160 Euro je nach Kirchensteuer und Krankenkasse abweichen. Spiel die Runway-Zahl schon früher als roten Faden an, damit der Beitrag sich nicht wie eine weitere Spar-Anleitung liest.",
+    "schnitt": 6.8,
+    "bestanden": true
+  },
+  "bildpruefung": {
+    "passt": true,
+    "grund": "Das Bild zeigt wie bestellt den menschenleeren Flur im harten Abendlicht mit ungeöffneten Kartons, dem in Folie verpackten Sessel und der angestrahlten, leeren Geldkassette, ohne Schrift oder sichtbare Verformungen, und erzählt die Geschichte vom verpufften Gehaltsplus kontrastreich und auch klein gut lesbar."
+  },
+  "titelbild": "ki",
+  "seitenbilder": 0,
+  "bilder": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ]
+}
