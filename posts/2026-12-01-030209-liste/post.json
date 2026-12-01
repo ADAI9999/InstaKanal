@@ -1,0 +1,122 @@
+{
+  "typ": "liste",
+  "erstellt": "2026-12-01T03:02:29.992Z",
+  "themenfeld": "Disziplin und Gewohnheiten: wie Veränderung wirklich abläuft, jenseits von Motivation",
+  "bildstil": "sinnbild",
+  "design": "nacht",
+  "thema": "Wiedereinstieg nach einem Fehltag",
+  "titel": "Drei Wochen jeden Morgen gelaufen. Dann fällt ein Tag aus, und alles fühlt sich verloren an. Fünf Schritte für den Tag danach.",
+  "aufhaenger": "Forscher haben gemessen, was ein Fehltag wirklich kostet.",
+  "bildidee": "An endless stone staircase rises through dense morning fog, and exactly one step is missing, leaving a dark gap in the otherwise perfect flight. On the step just beyond the gap stands a single pair of worn running shoes, laces trailing down into the void, as if someone had simply stepped across. A low golden sunrise cuts sideways through the fog and throws the long shadow of the shoes back over the empty gap.",
+  "bilder_auf_jeder_seite": false,
+  "seiten": [
+    {
+      "ueberschrift": "Zuerst der Befund",
+      "absaetze": [
+        "Forscher am University College London begleiteten 96 Menschen beim Aufbau einer neuen Gewohnheit. Zwölf Wochen lang, jeden Tag.",
+        "**Ein einzelner verpasster Tag bremste den Aufbau kaum.**",
+        "Der Ausfall ist selten das Problem. Eher das, was danach kommt."
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "1. Schreib den Fehltag auf. Mit Grund, ohne Urteil.",
+      "absaetze": [
+        "Nicht „War zu faul“, sondern: „Hat geschüttet, Regenjacke lag im Auto.“",
+        "Ein Urteil bringt nur schlechtes Gewissen. Ein Grund zeigt dir mit der Zeit, wo dein Plan klemmt."
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "2. Hol nichts nach. Mach beim Wiedereinstieg die kleinste Version.",
+      "absaetze": [
+        "Doppelt laufen, um den Ausfall auszugleichen, fühlt sich nach Disziplin an. **Es ist eine Strafe.**",
+        "Und eine Strafe ist ein Grund mehr, morgen liegen zu bleiben.",
+        "Schuhe an, einmal um den Block. Das reicht."
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "3. Zähl nicht die Serie. Zähl, wie oft du es getan hast.",
+      "absaetze": [
+        "40 Tage ohne Lücke, dann ein Ausfall. Die App zeigt: 0. Ehrlicher wäre: 40 von 41.",
+        "Je länger die Serie, desto lauter sagt die Null: „Jetzt ist eh alles egal.“",
+        "Diätforscher nennen das den Was-soll's-Effekt. Eine Strichliste kennt keine Null."
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "4. Leg für das nächste Mal einen Satz fest: „Wenn …, dann …“",
+      "absaetze": [
+        "„Wenn es um sechs schüttet, laufe ich die kurze Runde. In der alten Jacke.“",
+        "Der Grund aus Punkt 1 kommt meist wieder. Diesmal ist die Entscheidung gefallen, bevor du im Regen stehst."
+      ],
+      "bildidee": ""
+    },
+    {
+      "ueberschrift": "5. Steig am nächsten Tag wieder ein. Nicht erst am Montag.",
+      "absaetze": [
+        "Angenommen, du fällst zwölfmal im Jahr aus. Wer jedes Mal am nächsten Tag zurückkommt, verliert zwölf Tage.",
+        "Wer jedes Mal eine ganze Woche aussetzt, verliert 84. Fast ein Vierteljahr.",
+        "*So lange lief die ganze Studie in London.*"
+      ],
+      "bildidee": ""
+    }
+  ],
+  "caption": "In derselben Studie dauerte es im Mittel 66 Tage, bis die neue Handlung fast von selbst lief. Die Spanne: 18 bis über 250 Tage, teils hochgerechnet.\n\nWer nach drei Wochen noch jeden Morgen mit sich ringt, ist also nicht zu schwach. Sondern ziemlich normal.\n\nWelche Gewohnheit hast du nach einem Ausrutscher liegen lassen? Wie sähe heute ihre kleinste Version aus?",
+  "hashtags": [
+    "gewohnheiten",
+    "disziplin",
+    "dranbleiben",
+    "psychologie",
+    "selbstentwicklung"
+  ],
+  "quellen": [],
+  "lektorat": {
+    "entwurf": 2,
+    "titelseite": {
+      "note": 7,
+      "begruendung": "„Drei Wochen jeden Morgen gelaufen. Dann fällt ein Tag aus“ ist eine Szene, die fast jeder kennt, und „Forscher haben gemessen, was ein Fehltag wirklich kostet“ wirft eine echte Frage auf. „Fünf Schritte für den Tag danach“ klingt dagegen nach Ratgeber-Schema und ist etwas lang."
+    },
+    "ueberraschung": {
+      "note": 6,
+      "begruendung": "Der Kernrat „nicht zweimal auslassen, sofort wieder einsteigen“ ist in Gewohnheits-Content weit verbreitet. Frisch sind der Gedanke „Eine Strichliste kennt keine Null“ samt Was-soll's-Effekt und „40 von 41“. Der überraschendste Befund (66 Tage im Mittel, Spanne 18 bis über 250) steckt aber nur in der Bildunterschrift, die viele nie lesen."
+    },
+    "stimmigkeit": {
+      "note": 7,
+      "begruendung": "Die Zahlen stimmen mit der UCL-Studie überein (96 Personen, 12 Wochen, Fehltag kaum schädlich, 66 Tage, teils hochgerechnet), und die Rechnung 12 × 7 = 84 passt. „Der Ausfall ist selten das Problem. Eher das, was danach kommt“ wird aber als Befund präsentiert, obwohl die Studie das so nicht gemessen hat. Auch „Es ist eine Strafe“ auf Seite 4 wird nur behauptet."
+    },
+    "gehalt": {
+      "note": 7,
+      "begruendung": "Man nimmt konkret anwendbare Werkzeuge mit: den Fehltag mit Grund statt Urteil notieren, eine Wenn-dann-Regel für genau diesen Grund aufstellen, eine Strichliste statt einer Serie führen. Schritt 1 und Schritt 4 greifen sauber ineinander, das hebt den Beitrag über eine Tippsammlung."
+    },
+    "abwechslung": {
+      "note": 6,
+      "begruendung": "Die Mischung aus Studienbefund und Liste ist im Feed eher selten. Inhaltlich liegt der Beitrag aber nah an der Ruderin („Wer umkehrt, weil es schwer wird“) und am Knoten-Gleichnis, und die Notier-Mechanik erinnert an die Liste „Vielleicht“ der 72-Stunden-Regel."
+    },
+    "sprache": {
+      "note": 7,
+      "begruendung": "Konkrete Alltagsbilder wie „Hat geschüttet, Regenjacke lag im Auto“ und „Schuhe an, einmal um den Block“ klingen nach Mensch, nicht nach Ratgeber. Die Zwischenüberschriften sind allerdings ganze Doppelsätze. Seite 4 und Seite 5 sind mit vier Zeilen zu dicht für ein Karussell."
+    },
+    "schwaechste_stelle": "Die Schlusspointe auf Seite 7, „So lange lief die ganze Studie in London.“ Sie wirkt clever, ist aber nur ein Zahlenzufall: Dass 84 verlorene Tage zufällig der Studiendauer entsprechen, sagt nichts aus. Der Leser fragt sich „Und?“. Gleichzeitig endet das Karussell ohne Abschlussseite, und die eigentliche Erkenntnis (66 Tage, nicht drei Wochen) verschwindet in der Bildunterschrift.",
+    "hinweise": "Hol den 66-Tage-Befund mit der Spanne von 18 bis über 250 Tagen als eigene Schlussseite ins Karussell und verknüpfe ihn mit den „drei Wochen“ der Titelseite. Dann ist er die Pointe, und die Bildunterschrift wiederholt ihn nur. Streiche den Satz zur Studiendauer auf Seite 7 oder ersetze ihn durch eine Folgerung, etwa wie viel von den 66 Tagen eine Woche Aussetzen kostet. Kürze die Zwischenüberschriften auf je einen kurzen Imperativ und dünne Seite 5 auf drei Zeilen aus. Formuliere „Der Ausfall ist selten das Problem“ als eigene Folgerung statt als Studienergebnis, und begründe auf Seite 4 kurz, warum Nachholen eher schadet.",
+    "schnitt": 6.8,
+    "bestanden": true
+  },
+  "bildpruefung": {
+    "passt": true,
+    "grund": "Das Bild zeigt das bestellte surreale Motiv mit der endlosen Steintreppe im Nebel, der dunklen Lücke, den abgetragenen Laufschuhen samt herabhängenden Schnürsenkeln und dem goldenen Gegenlicht, das Schuhe und Lücke zentral und auch klein gut lesbar macht – die Burg im Hintergrund lenkt kaum ab, und Schrift oder Verformungen sind nicht zu sehen."
+  },
+  "titelbild": "ki",
+  "seitenbilder": 0,
+  "bilder": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ]
+}
